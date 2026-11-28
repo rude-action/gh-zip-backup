@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gh-zip-backup"
+version = "0.1.0"
+description = "Archive every repository of a GitHub account into a single zip file"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["requests>=2.25"]
+keywords = ["github", "backup", "archive", "zip"]
+
+[project.scripts]
+gh-zip-backup = "gh_zip_backup.cli:main"
+
+[tool.setuptools]
+packages = ["gh_zip_backup"]
